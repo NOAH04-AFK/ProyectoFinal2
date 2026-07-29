@@ -1,54 +1,48 @@
-# 📦 Sistema de Repartos y Logística
+# 📦 Proyecto Repartos
 
-Un sistema completo de gestión de envíos, asignación de entregas y seguimiento de repartos en tiempo real.
-
----
-
-## 🚀 Características Principales
-
-* 📱 **Aplicación Móvil (Repartidor):** Interfaz para gestión de entregas, cambio de estados en tiempo real y mapa de ruta.
-* 🖥️ **Panel Web de Administración:** Control total de usuarios, asignación de pedidos y monitoreo de repartidores.
-* 📍 **Geolocalización y Mapas:** Integración con mapas para trazado y optimización de rutas de entrega.
-* 🔐 **Autenticación Segura:** Sistema de roles (Administrador / Repartidor) respaldado por tokens JWT.
-* 🔄 **Sincronización en Tiempo Real:** Actualizaciones instantáneas sobre el estado de cada pedido.
+Sistema de gestión de entregas y repartos desarrollado en Java aplicándole principios de Programación Orientada a Objetos (POO) con persistencia de datos en MySQL.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🚀 Descripción del Proyecto
 
-### **Frontend / Móvil**
-* **Framework:** React Native / Expo (o React para la versión web)
-* **Estilos:** Tailwind CSS / StyleSheet Native
-* **Iconos:** Lucide React / Ionicons
+Este proyecto implementa la lógica de un sistema de repartos y logística aplicando los principios fundamentales de la **Programación Orientada a Objetos (POO)**. Permite administrar los pedidos, clientes, repartidores y el estado de los envíos de forma estructurada y persistente a través de una base de datos **MySQL**.
 
-### **Backend**
-* **Entorno de ejecución:** Node.js
-* **Framework:** Express.js
-* **Base de Datos:** PostgreSQL / MySQL (con Prisma ORM o Sequelize)
-* **Autenticación:** JSON Web Tokens (JWT) & bcrypt
+---
 
-### **Servicios de Mapas / Apis**
-* Google Maps API / Leaflet / Mapbox
+## 🧩 Conceptos de POO Aplicados
+
+* **Encapsulamiento:** Protección de los atributos de las clases (Pedidos, Repartidor, Cliente) mediante getters y setters.
+* **Herencia:** Jerarquía entre tipos de usuarios o tipos de entregas (ej. *Entrega Express*, *Entrega Estándar*).
+* **Polimorfismo:** Implementación de comportamientos dinámicos según el tipo de reparto o usuario.
+* **Abstracción:** Modelado de entidades del mundo real (Entregas, Vehículos, Rutas) dentro de clases Java.
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+* **Lenguaje de Programación:** Java (JDK 11 o superior)
+* **Base de Datos:** MySQL
+* **Conector BD:** JDBC (Java Database Connectivity / MySQL Connector)
+* **IDE Recomendado:** NetBeans / IntelliJ IDEA / Eclipse
 
 ---
 
 ## 💻 Requisitos Previos
 
-Antes de comenzar, asegúrate de tener instalado:
+Antes de ejecutar el proyecto, asegúrate de tener instalado:
 
-* [Node.js](https://nodejs.org/) (versión 18.x o superior)
-* [Git](https://git-scm.com/)
-* [PostgreSQL](https://www.postgresql.org/) o [MySQL](https://www.mysql.com/)
-* [Expo Go](https://expo.dev/) (en tu dispositivo móvil si usas React Native)
+1. **Java Development Kit (JDK):** Versión 11 o superior.
+2. **Servidor MySQL:** A través de XAMPP, WAMP o MySQL Server.
+3. **IDE de Java:** NetBeans, IntelliJ IDEA o Eclipse.
 
 ---
 
-## ⚙️ Instalación y Configuración
+## ⚙️ Configuración e Instalación
 
-Sigue estos pasos para levantar el proyecto en tu entorno local:
+### 1. Base de Datos (MySQL)
 
-### 1. Clonar el repositorio
-```bash
-git clone [https://github.com/tu-usuario/repartos-app.git](https://github.com/tu-usuario/repartos-app.git)
-cd repartos-app
-
+1. Abre tu administrador de MySQL (phpMyAdmin / MySQL Workbench).
+2. Crea la base de datos para el proyecto:
+   ```sql
+   CREATE DATABASE repartos_db
