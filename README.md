@@ -38,10 +38,19 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 
 ---
 
-## ⚙️ Configuración e Instalación
+## 📁 Estructura del Proyecto
 
-### 1. Base de Datos (MySQL)
-
+```text
+repartos/
+├── src/
+│   ├── config/          # Clase de conexión a la Base de Datos (JDBC)
+│   ├── model/           # Clases POO (Cliente, Repartidor, Pedido, Vehiculo)
+│   ├── dao/             # Data Access Object (Consultas SQL, Altas, Bajas, Cambios)
+│   ├── controller/      # Lógica de negocio
+│   └── view/            # Interfaz de usuario (Consola o Swing/JavaFX)
+├── lib/                 # Librerías (Driver JDBC mysql-connector-j.jar)
+├── database.sql         # Script para la creación de la Base de Datos
+└── README.md            # Documentación del proyecto
 1. Abre tu administrador de MySQL (phpMyAdmin / MySQL Workbench).
 2. Crea la base de datos para el proyecto:
    ```sql
