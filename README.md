@@ -49,9 +49,4 @@ repartos/
 │   ├── controller/      # Lógica de negocio
 │   └── view/            # Interfaz de usuario (Consola o Swing/JavaFX)
 ├── lib/                 # Librerías (Driver JDBC mysql-connector-j.jar)
-├── database.sql         # Script para la creación de la Base de Datos
 └── README.md            # Documentación del proyecto
-1. Abre tu administrador de MySQL (phpMyAdmin / MySQL Workbench).
-2. Crea la base de datos para el proyecto:
-   ```sql
-   CREATE DATABASE repartos_db
