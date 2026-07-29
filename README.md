@@ -41,12 +41,34 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 ## 📁 Estructura del Proyecto
 
 ```text
-repartos/
-├── src/
-│   ├── config/          # Clase de conexión a la Base de Datos (JDBC)
-│   ├── model/           # Clases POO (Cliente, Repartidor, Pedido, Vehiculo)
-│   ├── dao/             # Data Access Object (Consultas SQL, Altas, Bajas, Cambios)
-│   ├── controller/      # Lógica de negocio
-│   └── view/            # Interfaz de usuario (Consola o Swing/JavaFX)
-├── lib/                 # Librerías (Driver JDBC mysql-connector-j.jar)
-└── README.md            # Documentación del proyecto
+ProyectoFinal2/
+├── .idea/
+└── src/main/java/udla/jcomina/
+    ├── Interfaces/
+    │   ├── Asignable.java
+    │   └── Persistible.java
+    ├── Persistencia/
+    │   ├── ClienteDAO.java
+    │   ├── ConexionMysql.java
+    │   ├── PedidoDAO.java
+    │   └── RepartidorDAO.java
+    ├── Servicio/
+    │   ├── GestionAsignacionPedidos.java
+    │   ├── GestorPedidos.java
+    │   ├── GestorUsuario.java
+    │   └── SistemaReparto.java
+    ├── UI/
+    │   └── main.java
+    └── model/
+        ├── Cliente.java
+        ├── Pedido.java
+        ├── Persona.java
+        ├── Repartidor.java
+        ├── TipoVehiculo.java
+        ├── Zona.java
+        ├── estadoPedido.java
+        ├── estadoRepartidor.java
+        └── prioridad.java
+├── .gitignore
+├── pom.xml
+└── README.md
